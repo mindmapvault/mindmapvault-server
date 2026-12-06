@@ -6,6 +6,14 @@ The format is based on Keep a Changelog and this project follows Semantic Versio
 
 ## [Unreleased]
 
+## [0.6.11] - 2026-12-06
+
+Security updates to the web app's libraries.
+
+### Security
+- **The npm dependencies of `frontend_app` are updated** (`pnpm update`), closing the remaining `pnpm audit` findings in `react-router`, `dompurify`, `minimatch`, `glob`, `terser` and `postcss-selector-parser`. The overrides for `glob`, `minimatch` and `postcss-selector-parser` are raised, and the audit no longer needs any ignored advisories. Security Guard's frontend audit passes again.
+- The desktop app's `@tauri-apps/*` packages stay on the minor versions of their Rust crates.
+
 ## [0.6.10] - 2026-12-06
 
 Security updates to the server's libraries.
