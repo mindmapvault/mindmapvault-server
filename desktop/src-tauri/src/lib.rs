@@ -2,9 +2,9 @@ mod local_store;
 
 use local_store::{
     apply_local_password_rotation,
-    delete_local_profile, delete_local_vault, export_vault_file, get_local_attachment,
+    delete_local_profile, delete_local_vault, get_local_attachment,
     get_local_profile, get_local_storage_dir, get_local_storage_summary, get_local_vault_blob,
-    get_local_vault_detail, import_vault_file, is_wsl_environment, list_local_profiles,
+    get_local_vault_detail, is_wsl_environment, list_local_profiles,
     list_local_vaults, pick_local_storage_dir, prune_local_attachments, reset_local_storage_dir,
     save_local_attachment, save_local_profile, save_local_vault, save_local_vault_blob,
     set_active_user, set_local_storage_dir, update_local_vault_meta, verify_local_vault_integrity,
@@ -45,8 +45,6 @@ pub fn run() {
             pick_local_storage_dir,
             is_wsl_environment,
             // Import / Export
-            export_vault_file,
-            import_vault_file,
             // Password rotation
             apply_local_password_rotation,
             // Integrity verification
