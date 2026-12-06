@@ -6,6 +6,14 @@ The format is based on Keep a Changelog and this project follows Semantic Versio
 
 ## [Unreleased]
 
+## [0.6.10] - 2026-12-06
+
+Security updates to the server's libraries.
+
+### Security
+- **The backend's Rust dependencies are updated**, closing three RustSec advisories: `cookie` 0.18.1 (private cookie nonces could repeat in processes that fork, RUSTSEC-2026-0594), `quinn-udp` 0.5.15 (a receive loop could spin after a truncated datagram, RUSTSEC-2026-0538) and `url` 2.5.8 (stack overflow in `Url::origin()` on nested `blob:` URLs, RUSTSEC-2026-0592). Security Guard's audit passes again.
+- The desktop app's Rust dependencies are updated too.
+
 ## [0.6.9] - 2026-11-22
 
 Saving no longer fails with "attachment not found".
